@@ -287,8 +287,8 @@
               ]
               ++ [
                 toolBundle
-                wrappedPkgs
-              ];
+              ]
+              ++ wrappedPkgs;
 
             shellMotd = ''
               Starting ${name}
